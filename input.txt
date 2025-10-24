@@ -1,0 +1,5 @@
+Service: Cloud Storage - Energy consumption 150 kWh per 1000 requests
+Service: API Gateway - Energy consumption 75 kWh per 1000 requests
+Service: Database Query - Energy consumption 200 kWh per 1000 requests
+Message: Carbon footprint assessment completed for SDG 12
+Message: Sustainable consumption metrics validated
